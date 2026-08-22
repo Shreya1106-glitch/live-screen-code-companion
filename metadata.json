@@ -1,0 +1,6 @@
+{
+  "name": "Live Screen & Code Companion",
+  "description": "Real-time AI pair programmer and debugging assistant observing screen and audio streams via Gemini Multimodal Live API over WebSockets.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
